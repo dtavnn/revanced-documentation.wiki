@@ -1,8 +1,8 @@
 Options: Information about the patch
 ==
-### [YouTube](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-comgoogleandroidyoutube)
+### [YouTube](https://github.com/dtavnn/revanced-patches/tree/revanced-extended#-comgoogleandroidyoutube)
 
-### [YouTube Music](https://github.com/inotia00/revanced-patches/tree/revanced-extended#-comgoogleandroidappsyoutubemusic)
+### [YouTube Music](https://github.com/dtavnn/revanced-patches/tree/revanced-extended#-comgoogleandroidappsyoutubemusic)
 
 Patches that need to be included or excluded depending on the situation
 ==
